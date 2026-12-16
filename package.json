@@ -1,0 +1,50 @@
+{
+  "name": "bb-plugin-pdf-named-preview",
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "Preview PDF files in BB with their original filename preserved when saving or downloading.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/docomoz/bb-plugin-pdf-named-preview.git"
+  },
+  "homepage": "https://github.com/docomoz/bb-plugin-pdf-named-preview#readme",
+  "keywords": [
+    "bb-plugin",
+    "pdf",
+    "preview",
+    "file-opener",
+    "download"
+  ],
+  "engines": {
+    "bb": ">=0.48",
+    "bbPluginSdk": ">=0.6.0"
+  },
+  "bb": {
+    "name": "PDF Named Preview",
+    "description": "Preview PDF files in BB's side panel with their original filename preserved when saving.",
+    "branding": {
+      "icon": "FileText"
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx",
+    "skills": []
+  },
+  "scripts": {
+    "build": "bb plugin build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.255",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "clsx": "^2.1.1",
+    "hono": "^4.11.9",
+    "tailwind-merge": "^3.7.3",
+    "typescript": "^5.7.0",
+    "zod": "^4.6.5"
+  }
+}
