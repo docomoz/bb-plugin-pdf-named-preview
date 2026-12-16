@@ -1,9 +1,9 @@
 {
   "name": "bb-plugin-pdf-named-preview",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "MIT",
   "type": "module",
-  "description": "Preview PDF files in BB with their original filename preserved when saving or downloading.",
+  "description": "Preview PDF files in the side panel and keep their original file name when saving or downloading.",
   "repository": {
     "type": "git",
     "url": "https://github.com/docomoz/bb-plugin-pdf-named-preview.git"
@@ -14,7 +14,8 @@
     "pdf",
     "preview",
     "file-opener",
-    "download"
+    "download",
+    "filename"
   ],
   "engines": {
     "bb": ">=0.48",
@@ -22,13 +23,19 @@
   },
   "bb": {
     "name": "PDF Named Preview",
-    "description": "Preview PDF files in BB's side panel with their original filename preserved when saving.",
+    "description": "Preview PDF files in the side panel and keep their original file name when saving or downloading.",
     "branding": {
       "icon": "FileText"
     },
     "server": "./server.ts",
     "app": "./app.tsx",
     "skills": []
+  },
+  "bbMarketplace": {
+    "category": "file-viewers-and-editors",
+    "screenshots": [
+      "./screenshots/pdf-preview.png"
+    ]
   },
   "scripts": {
     "build": "bb plugin build",
